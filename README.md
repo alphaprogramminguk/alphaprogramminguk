@@ -6,7 +6,7 @@ We wrote software for RISC OS, Psion palmtops and Windows 3.1 in the 90s and ear
 
 [CocoGnut](https://alpha-programming.co.uk/software/cocognut/) is a file sharing program for the RISC OS desktop. It uses the Gnutella network, which is somehow still going, and so are we.
 
-The last version came out in 2005. Version 2.0.0 is now out as an [alpha release](https://github.com/alphaprogramminguk/CocoGnut/releases). It's free software under the MIT licence, and [the source code](https://github.com/alphaprogramminguk/CocoGnut) is here too.
+The last version came out in 2005. [Version 2.0.0](https://github.com/alphaprogramminguk/CocoGnut/releases) is now out. It's free software under the MIT licence, and [the source code](https://github.com/alphaprogramminguk/CocoGnut) is here too.
 
 ## Everything else
 
